@@ -1,0 +1,66 @@
+*{
+  padding:0;
+  margin:0;
+ }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 40px;
+            background: white;
+            border-bottom: 1px solid #eee;
+        }
+
+        .navbar .logo {
+            font-size: 20px;
+            font-weight: normal;
+            color: #0066ff;
+        }
+
+        .navbar .links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar .links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 20px;
+        }
+
+        .navbar .account {
+            background: #e6f0ff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .card-row{
+        display:flex;
+        width:fit-content;
+        gap:35px;
+        justify-content:center;
+        margin-bottom: 20px;
+        }
+
+        .card1 {
+            background: white;
+            height: 400px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid black;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card11 {
+            background: #fff;
+            height: 100px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            border:1px solid black;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }

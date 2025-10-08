@@ -1,0 +1,227 @@
+*{
+  padding:0;
+  margin:0;
+ }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 40px;
+            background: white;
+            border-bottom: 1px solid #eee;
+        }
+
+        .navbar .logo {
+            font-size: 20px;
+            font-weight: normal;
+            color: #0066ff;
+        }
+
+        .navbar .links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar .links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 20px;
+        }
+
+        .navbar .account {
+            background: #e6f0ff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .ticker{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 40px auto;
+            text-align: center;
+            font-family: serif;
+        }
+
+        .button{
+            background-color: lightskyblue;
+            color:rgb(83, 83, 201);
+        }
+
+        .feature{
+            font-size:40px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+       .card-row{
+        display:flex;
+        width:fit-content;
+        gap:35px;
+        justify-content:center;
+        margin-bottom: 20px;
+        }
+
+         .card1 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card2 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card3 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card4 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card5 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card6 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card7 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card8 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card9 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card10 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card11 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card12 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card13 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card14 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card15 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card16 {
+            background: #fff;
+            height: 450px;
+            width: 300px;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .bot{
+            background-color: rgb(231, 237, 247);
+            font-weight: lighter;
+        }
+
+        .sb{
+            justify-content: left;
+            align-items: start;
+        }
+
+        .bot-row{
+        display:flex;
+        gap:20px;
+        justify-content:center;
+        margin-bottom: 20px; 
+        }
